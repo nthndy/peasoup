@@ -11,15 +11,15 @@ I'm taking stock of each plant individually today as I'm going to order another 
 
 ![The balcony pond, getting crowded]({{ site.baseurl }}/assets/img/balcony_pond_25jul.jpg)
 
-A little bit of research has informed me that now is probably not the best time of year to split the pygmy lily (*Nymphaea*) despite it proliferating on my balcony. I might take the *Leucojum* down and perhaps a few irises. Hopefully this will have the effect of introducing a bit more invertebrate life into the fountain pond too. I was pleased to notice what I think are seed shrimp (Ostracoda) flying about beneath the surface of the lily pads like little flying cars nipping about their underwater metropolis. I managed to catch one in a shot glass and take a terrible image that doesn't really confirm anything, but to the naked eye they definitely have a very similar morphology. It's great to see these ostracods zooming around this environment as they are scavengers and detritivores that graze on the type of biofilm that's currently turning the main fountain pond green. This got me thinking perhaps I should build a microscope to start properly identifying these critters.
+A little bit of research has informed me that now is probably not the best time of year to split the pygmy lily (*Nymphaea*) despite it proliferating on my balcony. I might take the *Leucojum* down and perhaps a few irises. Hopefully this will have the effect of introducing a bit more invertebrate life into the fountain pond too. I was pleased to notice what I think are [seed shrimp]({{ site.baseurl }}/animals/#animal-crustaceans) (Ostracoda) flying about beneath the surface of the lily pads like little flying cars nipping about their underwater metropolis. I managed to catch one in a shot glass and take a terrible image that doesn't really confirm anything, but to the naked eye they definitely have a very similar morphology. It's great to see these ostracods zooming around this environment as they are scavengers and detritivores that graze on the type of biofilm that's currently turning the main fountain pond green. This got me thinking perhaps I should build a microscope to start properly identifying these critters.
 
 ![A seed shrimp caught in a shot glass]({{ site.baseurl }}/assets/img/ostracod_25jul.jpg)
 
-I also have a security camera that I am considering deploying with some sort of automated wildlife detection image processing pipeline, although this will be resolution-limited so only useful for identifying larger avian or mammalian visitors, birds and foxes etc. It doesn't seem like too much of a step away from the kind of thing I have been doing as a profession for the last decade or so: object detection, tracking and classification from (microscopy) images. I just need a suitable training data set, of which I'm sure there are plenty of open source ones, and a couple of free days to script an automated pipeline. I'll have a think about it...
+I also have a security camera that I am considering deploying with some sort of automated wildlife detection image processing pipeline, although this will be resolution-limited so only useful for identifying larger avian or mammalian visitors, birds and [foxes]({{ site.baseurl }}/animals/#animal-red-fox) etc. It doesn't seem like too much of a step away from the kind of thing I have been doing as a profession for the last decade or so: object detection, tracking and classification from (microscopy) images. I just need a suitable training data set, of which I'm sure there are plenty of open source ones, and a couple of free days to script an automated pipeline. I'll have a think about it...
 
 ![Testing the detection pipeline on the cats]({{ site.baseurl }}/assets/img/cat_detection_25jul.jpg)
 
-As well as the presence of ostracods and snails, one key difference between the clear waters of my balcony ecosystem and the peasoup downstairs is the relative abundance of oxygenators such as [hornwort]({{ site.baseurl }}/plants/#plant-hornwort) (*Ceratophyllum demersum*). I think I have approximately 8 bunches in my balcony versus about twice that in the main pond. I think that ordering a significantly larger amount of oxygenators and perhaps transplanting some from the balcony pond is probably the most cost effective way to fight off the biofilms that are still coating the walls and base of the communal pond. I ran a quick water test on my balcony pond to compare to the fountain pond and note that both are similar, so hopefully any transplant won't be too much of a shock.
+As well as the presence of ostracods and [snails]({{ site.baseurl }}/animals/#animal-pond-snails), one key difference between the clear waters of my balcony ecosystem and the peasoup downstairs is the relative abundance of oxygenators such as [hornwort]({{ site.baseurl }}/plants/#plant-hornwort) (*Ceratophyllum demersum*). I think I have approximately 8 bunches in my balcony versus about twice that in the main pond. I think that ordering a significantly larger amount of oxygenators and perhaps transplanting some from the balcony pond is probably the most cost effective way to fight off the biofilms that are still coating the walls and base of the communal pond. I ran a quick water test on my balcony pond to compare to the fountain pond and note that both are similar, so hopefully any transplant won't be too much of a shock.
 
 ![Balcony pond test results]({{ site.baseurl }}/assets/img/balcony_testing_25jul.jpg)
 
@@ -100,15 +100,15 @@ So, to conclude, here is what I actually ordered:
 **Deep water**
 
 - 2 un-named water lilies, *Nymphaea* — £20
-- 1 water hawthorn, *Aponogeton distachyos* — £10
+- 1 [water hawthorn]({{ site.baseurl }}/plants/#plant-water-hawthorn), *Aponogeton distachyos* — £10
 
 **Marginals for the fountain ledges**
 
 - 1 white [flowering rush]({{ site.baseurl }}/plants/#plant-flowering-rush), *Butomus umbellatus* 'Alba' — £6
-- 1 hard rush, *Juncus inflexus* — £4.50
-- 1 marsh marigold, *Caltha palustris* — £5
-- 2 water forget-me-not, *Myosotis scorpioides* — £9
-- 1 water mint, *Mentha aquatica* — £4.50
+- 1 [hard rush]({{ site.baseurl }}/plants/#plant-hard-rush), *Juncus inflexus* — £4.50
+- 1 [marsh marigold]({{ site.baseurl }}/plants/#plant-marsh-marigold), *Caltha palustris* — £5
+- 2 [water forget-me-not]({{ site.baseurl }}/plants/#plant-water-forget-me-not), *Myosotis scorpioides* — £9
+- 1 [water mint]({{ site.baseurl }}/plants/#plant-water-mint), *Mentha aquatica* — £4.50
 
 **Hardware**
 

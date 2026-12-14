@@ -569,7 +569,7 @@
     - date: 2026-12-14
       status: thriving
       note: >-
-        Moved to the balcony nursery when the fountain was switched off. Dense rosettes of fresh leaves, plus a younger plant alongside.
+        Moved to the balcony nursery when the fountain was switched off. The two bushy plants at the front of the tub are thriving, with dense rosettes of fresh leaves.
       photos:
         - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
@@ -600,9 +600,9 @@
   init_photo: /assets/img/beccabunga_init.jpg
   checks:
     - date: 2026-12-14
-      status: thriving
+      status: struggling
       note: >-
-        Moved to the balcony nursery when the fountain was switched off, and has bounced back: sprawling, bright green and spilling over the edge of the tub.
+        Moved to the balcony nursery when the fountain was switched off. A few green stems trailing over the edge of the tub, but only just hanging on.
       photos:
         - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04

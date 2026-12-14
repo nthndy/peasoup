@@ -378,11 +378,18 @@
   latin: "Felis catus"
   group: mammals
   photo: /assets/img/animals/card_cat.jpg
-  notes: "A tabby, caught prowling past once in August."
-  first_seen: 2026-08-24
+  notes: "A tabby, caught prowling past the pond once in August. Also logged: two resident balcony cats, both rare, extra-domesticated Norwegian forest cat × ragdoll crosses, seldom observed more than a metre from a sunny spot or their food bowl."
+  first_seen: 2026-05-04
   last_seen: 2026-08-24
-  count: 1
+  count: 3
   sightings:
+    - date: 2026-05-04
+      photo: /assets/img/animals/extra_bonus_cat_2.jpg
+      label: "Balcony resident #1, guarding the nursery"
+    - date: 2026-07-25
+      time: "06:11"
+      photo: /assets/img/animals/extra_cat_detection_25jul.jpg
+      label: "Balcony resident #2, testing the detection camera"
     - date: 2026-08-24
       time: "07:49"
       photo: /assets/img/animals/20260824_074933.jpg

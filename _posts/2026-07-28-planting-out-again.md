@@ -73,7 +73,7 @@ The [alba lily]({{ site.baseurl }}/plants/#plant-alba-lily) is still thriving, a
 
 ![Carex]({{ site.baseurl }}/assets/img/carex_28jul.jpg)
 
-Planting out again, I was super pleased to see that I'd been shipped a lily with a pink flower already in bud! This great pic also shows a little hitchhiking snail on the root bundle, as well as the knotted, gnarled rhizome at the bottom left. I derive a great amount of satisfaction from unwrapping these alien-like tubers from their wet paper wrappings, like a soggy pass-the-parcel.
+Planting out again, I was super pleased to see that I'd been shipped a lily with a pink flower already in bud! This great pic also shows a little hitchhiking [snail]({{ site.baseurl }}/animals/#animal-pond-snails) on the root bundle, as well as the knotted, gnarled rhizome at the bottom left. I derive a great amount of satisfaction from unwrapping these alien-like tubers from their wet paper wrappings, like a soggy pass-the-parcel.
 
 ![Lily bud]({{ site.baseurl }}/assets/img/lily_bud_28jul.jpg)
 

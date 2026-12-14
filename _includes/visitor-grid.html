@@ -1,0 +1,23 @@
+{% comment %}
+  Clickable montage of pond visitors. Each tile links to that animal on the Animals page.
+  Usage: {% include visitor-grid.html keys="fox_ginger,magpie" title="Who visits our pond" subtitle="..." %}
+  Keys are entries in _data/animals.yml.
+{% endcomment %}
+{% assign grid_keys = include.keys | split: "," %}
+<figure class="visitor-grid">
+  {% if include.title %}<figcaption class="visitor-grid-head"><strong>{{ include.title }}</strong>{% if include.subtitle %}<span>{{ include.subtitle }}</span>{% endif %}</figcaption>{% endif %}
+  <div class="visitor-grid-tiles">
+  {% for k in grid_keys %}
+    {% assign a = site.data.animals | where: "key", k | first %}
+    {% if a %}
+    {% assign slug = a.key | replace: "_", "-" %}
+    {% if a.group == "fox-family" and a.key != "red_fox" %}{% assign label = "Red fox · " | append: a.name %}{% else %}{% assign label = a.name %}{% endif %}
+    <a class="visitor-tile" href="{{ '/animals/' | relative_url }}#animal-{{ slug }}">
+      <img src="{{ a.photo | relative_url }}" alt="{{ label }}" loading="lazy">
+      <span class="visitor-tile-name">{{ label }}</span>
+      <span class="visitor-tile-meta">{{ a.count }} {% if a.group == "pond-life" %}photo{% else %}sighting{% endif %}{% if a.count != 1 %}s{% endif %}</span>
+    </a>
+    {% endif %}
+  {% endfor %}
+  </div>
+</figure>
