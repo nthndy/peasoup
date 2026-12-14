@@ -1,0 +1,10 @@
+# Bulky source data for the winter inventory: kept locally, not committed.
+# 150 trail-cam clips (~150 MB; also covered by the repo-wide *.mp4 rule)
+raw/
+# 1 fps frames extracted from every clip (~135 MB)
+frames/
+# 5 fps frames for the wagtail and woodpigeon clips
+frames_hi/
+# contact sheets, ID-check montages, scratch notes
+work/
+__pycache__/

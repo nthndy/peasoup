@@ -34,6 +34,7 @@ exclude:
   - Gemfile.lock
   - .github/
   - .claude/
+  - winter_inventory/
 
 # Default front matter so new posts need almost none.
 defaults:

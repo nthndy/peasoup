@@ -20,6 +20,15 @@ targets:
   ph:        { unit: "",    safe: [6.5, 8.5], warn: [6.0, 9.0], range: [5, 9], step: 1 }
 
 log:
+  - date: 2026-12-14
+    ammonia: 0
+    nitrite: 0.25
+    phosphate: 7.5
+    ph: 9
+    note: >-
+      Winter check with the fountain switched off. Identical to October:
+      ammonia 0 ppm, nitrite 0.25 ppm, phosphate 7.5 ppm, pH 9.
+
   - date: 2026-10-04
     ammonia: 0
     nitrite: 0.25
@@ -32,7 +41,7 @@ log:
     photos:
       - /assets/img/water_4oct.jpg
 
-  - date: 2026-08-16
+  - date: 2026-08-24
     ammonia: 0
     nitrite: 0
     phosphate: 5

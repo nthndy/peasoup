@@ -357,6 +357,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
 .carousel-nav[hidden] { display: none; }
 .carousel-dots { display: flex; justify-content: center; gap: .4rem; }
 .carousel-dots[hidden] { display: none; }
+.carousel-counter { text-align: center; font-family: var(--font-mono); font-size: .75rem; color: var(--ink-soft); margin: .6rem 0 0; }
 .carousel-dot {
   width: 8px; height: 8px; padding: 0; border-radius: 50%;
   border: 1px solid var(--grey); background: var(--grey); cursor: pointer;
