@@ -10,3 +10,6 @@ __pycache__/
 
 # Source video kept outside the repo; see ../peasoup_video_originals/
 *.mp4
+
+# Local pond-cam inventory (raw clips, frames, drafts); never committed
+winter_2026_animal_inventory/

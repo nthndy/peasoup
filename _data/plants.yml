@@ -91,6 +91,10 @@
   notes: British native. Aquatic to 30cm or as a marginal. Label warns it can be invasive.
   init_photo: /assets/img/mares_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: thriving
       note: >-
@@ -140,6 +144,12 @@
   notes: Cotton bud grass. Up to 10cm of water. Acts as an oxygenator. Height 25-30cm, spread 50cm.
   init_photo: /assets/img/fibreoptic_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        The fountain-shelf pot moved to the balcony nursery when the fountain was switched off. Still a lush, bright green tuft.
+      photos:
+        - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
       status: thriving
       note: >-
@@ -197,6 +207,10 @@
   notes: Native. 30-60cm of water above soil, full sun to partial shade. Flowers June-Aug.
   init_photo: /assets/img/nymphoides_init.jpg
   checks:
+    - date: 2026-12-14
+      status: struggling
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: struggling
       note: >-
@@ -249,6 +263,10 @@
   notes: Inoculated from the balcony pond in an attempt to mitigate water evaporation during the summer heatwaves.
   init_photo: /assets/img/duckweed_16aug.jpg
   checks:
+    - date: 2026-12-14
+      status: steady
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: steady
       note: Topped up with more fronds to encourage a bit more greenery.
@@ -266,6 +284,10 @@
   notes: Rhizome planted at 45 degrees, weighted with pea gravel, full sun.
   init_photo: /assets/img/alba_lily_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: thriving
       note: >-
@@ -316,6 +338,10 @@
     weighted with pea gravel alongside the existing Alba lily.
   init_photo: /assets/img/lily_bud_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: steady
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: steady
       note: >-
@@ -354,6 +380,12 @@
   notes: Cape pondweed. Strap-like floating leaves, fragrant white flowers. Prefers cooler water.
   init_photo: /assets/img/hawthorn_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        Unchanged since October, and still putting out flowers in mid-November.
+      photos:
+        - /assets/img/hawthorn_snail_12nov.jpg
     - date: 2026-10-04
       status: thriving
       note: Still flowering, with a hint of dormancy prep starting to show.
@@ -382,6 +414,10 @@
   notes: Water knotweed. Native. Better in deep water but tolerates damp. Flowers July-Sept, planting depth 15-90cm.
   init_photo: /assets/img/knotweed_init.jpg
   checks:
+    - date: 2026-12-14
+      status: steady
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: steady
       note: >-
@@ -413,6 +449,10 @@
   notes: Height 90cm, spread 45cm. Full sun, hardy. Planting depth 5-45cm above soil.
   init_photo: /assets/img/flowering_rush_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: thriving
       note: >-
@@ -454,6 +494,10 @@
   notes: White-flowered form, kept as a separate entry from the existing (pink-flowered) Flowering rush.
   init_photo: /assets/img/white_rush_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: struggling
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: struggling
       note: >-
@@ -473,6 +517,10 @@
   notes: Native. Stiff, grey-green, upright stems. Tolerates a range of water depths.
   init_photo: /assets/img/hard_rush_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: struggling
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: struggling
       note: >-
@@ -518,6 +566,12 @@
   notes: Native. Shallow margins, small blue flowers May-Sept.
   init_photo: /assets/img/forgetmenot_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        Moved to the balcony nursery when the fountain was switched off. Dense rosettes of fresh leaves, plus a younger plant alongside.
+      photos:
+        - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
       status: steady
       note: >-
@@ -545,6 +599,12 @@
   notes: Native shallow water plant. 0-10cm above soil. Flowers May-Aug.
   init_photo: /assets/img/beccabunga_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        Moved to the balcony nursery when the fountain was switched off, and has bounced back: sprawling, bright green and spilling over the edge of the tub.
+      photos:
+        - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
       status: struggling
       note: >-
@@ -588,6 +648,10 @@
   notes: Native shallow water plant. Up to 15cm above soil. Height to 123cm, flowers June-Aug, shade tolerant.
   init_photo: /assets/img/carex_init.jpg
   checks:
+    - date: 2026-12-14
+      status: thriving
+      note: >-
+        No change since October; settling into winter dormancy.
     - date: 2026-10-04
       status: thriving
       note: >-
@@ -626,6 +690,12 @@
   notes: Spreading perennial. Flowers June-Aug. Up to 15cm of water, height to 8cm.
   init_photo: /assets/img/jenny_init.jpg
   checks:
+    - date: 2026-12-14
+      status: struggling
+      note: >-
+        Moved to the balcony nursery when the fountain was switched off. Mostly bare stems, with a few fresh yellow-green leaves at the tips. Hanging on.
+      photos:
+        - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
       status: struggling
       note: >-
@@ -675,6 +745,12 @@
   notes: Native. Kingcup. Boggy margins to shallow water, flowers Mar-Jun (early — this planting is out of season).
   init_photo: /assets/img/marigold_28jul.jpg
   checks:
+    - date: 2026-12-14
+      status: steady
+      note: >-
+        Moved to the balcony nursery when the fountain was switched off. Leaves dying back and the last flower head gone over; going dormant as expected.
+      photos:
+        - /assets/img/balcony_nursery_12nov.jpg
     - date: 2026-10-04
       status: thriving
       note: >-
